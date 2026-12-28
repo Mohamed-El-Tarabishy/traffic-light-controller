@@ -95,7 +95,7 @@ The real times are 14% shorter. The likely reason is C1: an electrolytic capacit
 | C1: 100 µF in place of 10 µF | Everything about 10 times slower |
 | One more 10 kΩ, from NE555 pin 5 to A | Only yellow gets clearly shorter: 1.0 s in place of 1.5 s |
 
-The last one works because pin 5 sets the voltage where C1 stops charging. In yellow, A is 0 and pulls this voltage down, so the pulse ends sooner. I tested it in a simulation, not on the board yet. The numbers are on page 13 of the report.
+The last one is closer to a real road, where yellow is only the short change between green and red. It works because pin 5 sets the voltage where C1 stops charging. In yellow, A is 0 and pulls this voltage down, so the pulse ends sooner. I tested it in a simulation, not on the board yet. The numbers are on page 13 of the report.
 
 ## How I tested it
 
@@ -115,6 +115,6 @@ I built the board one chip at a time and tested it after each one, so a mistake 
 
 **Mohamed El Tarabishy**, Computer Science student at the Arab Academy for Science, Technology and Maritime Transport (AASTMT), College of Computing and Information Technology.
 
-Bonus project for the Digital Logic Design course, Dr. Radwa Khalil, December 2026. I learned the basics with the [Digital Logic videos by Ayatallah Salem](https://www.youtube.com/@ayatallahahmed1659).
+Bonus project for the Digital Logic Design course, Dr. Radwa Khalil, December 2026. It earned the full bonus, 5 out of 5. I learned the basics with the [Digital Logic videos by Ayatallah Salem](https://www.youtube.com/@ayatallahahmed1659).
 
 **AI use:** an AI assistant (Claude) helped with the design, a step-by-step build guide, the report and this page. I wired and tested the board myself.
